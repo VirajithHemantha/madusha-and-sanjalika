@@ -16,7 +16,6 @@ export const wedding = {
   dateParts: ["30", "January", "2027"] as const, // big date in the hero
   timeLabel: "10:30 AM", // shown on the venue card as "from 10:30 AM"; empty hides it
   timeRange: "10:30 AM – 4:30 PM",
-  poruwaTime: "10:30 AM",
   // Countdown target and calendar entry
   start: "2027-01-30T10:30:00+05:30",
   end: "2027-01-30T16:30:00+05:30",
@@ -36,7 +35,7 @@ export const wedding = {
 
   // Programme, shown as a timeline. Leave time empty until it is confirmed.
   events: [
-    { title: "Poruwa Ceremony", time: "10:30 AM", icon: "rings", note: "The traditional Poruwa ceremony" },
+    { title: "Poruwa Ceremony", time: "", icon: "rings", note: "The traditional Poruwa ceremony" },
     { title: "Homecoming Lunch", time: "", icon: "utensils", note: "A celebration feast with family and friends" },
     { title: "Celebration", time: "", icon: "music", note: "Music, dance and joyful moments" },
     { title: "Farewell", time: "4:30 PM", icon: "pin", note: "Fond farewells to the newlyweds" },

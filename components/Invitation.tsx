@@ -158,7 +158,6 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
           ))}
           <Divider />
           <p className="ic-when">{wedding.weekday} · {wedding.dateLong}</p>
-          <p className="ic-when">Poruwa Ceremony · {wedding.poruwaTime}</p>
           <p className="ic-when">{wedding.timeRange}</p>
           <p className="ic-where">{wedding.venue.name}<br />{wedding.venue.address}</p>
         </section>
@@ -173,7 +172,7 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
             <p className="mq-cast"><span>Starring</span>{wedding.partner1} as the Groom · {wedding.partner2} as the Bride</p>
             <p className="mq-premiere">Grand premiere in</p>
             <Countdown to={wedding.start} />
-            <p className="mq-date">{wedding.dateShort.replace(/ /g, "")} · Poruwa {wedding.poruwaTime} · {wedding.venue.name}</p>
+            <p className="mq-date">{wedding.dateShort.replace(/ /g, "")} · {wedding.venue.name}</p>
           </div>
         </section>
 
