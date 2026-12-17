@@ -63,7 +63,7 @@ export default function LinkGenerator() {
     <div className={styles.page}>
       <main className={styles.card}>
         <h1 className={styles.title}>{coupleNames}</h1>
-        <p className={styles.sub}>Wedding invitation link &amp; WhatsApp message</p>
+        <p className={styles.sub}>Homecoming invitation link &amp; WhatsApp message</p>
 
         <form onSubmit={generate} noValidate>
           <div className={styles.row}>

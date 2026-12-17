@@ -14,12 +14,6 @@ type Phase = "closed" | "opening" | "gone" | "removed";
 
 const [month, year] = [wedding.dateLong.split(" ")[1], wedding.dateParts[2]];
 
-const gallery = [
-  { src: "/pre/couple-2.jpg", alt: `${coupleNames} embracing in front of the Taj Mahal`, caption: "Two hearts" },
-  { src: "/pre/couple-3.jpg", alt: `${coupleNames} on a boat across the river from the Taj Mahal`, caption: "One story" },
-  { src: "/pre/couple-4.jpg", alt: `${coupleNames} resting together on a garden bench`, caption: "Forever" },
-];
-
 export default function Invitation({ guest = "" }: { guest?: string }) {
   const [phase, setPhase] = useState<Phase>("closed");
   const [playing, setPlaying] = useState(false);
@@ -115,8 +109,8 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
         {/* ============ HERO ============ */}
         <header id="hero" className="hero">
           <Toran className="hero-toran" />
-          <p className="kicker">The Wedding Of</p>
-          <ArchPhoto src="/pre/couple-1.jpg" alt={`${coupleNames}, illustrated walking hand in hand in traditional wedding clothes`} className="hero-arch" />
+          <p className="kicker">The Homecoming Of</p>
+          <ArchPhoto src="/pre/wedding-1.webp" alt={`${coupleNames} standing arm in arm on a rose-covered wedding stage`} className="hero-arch" />
           <h1 className="hero-names">
             <span>{wedding.partner1}</span>
             <span className="hero-and" aria-hidden="true">&amp;</span>
@@ -150,7 +144,7 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
         {/* ============ INVITATION CARD ============ */}
         <section id="card" className="invite-card rise" aria-label="Invitation">
           <p className="ic-text">We cordially invite you</p>
-          <p className="ic-text">to the wedding celebration of</p>
+          <p className="ic-text">to the homecoming celebration of</p>
           {wedding.families.map((f, i) => (
             <div key={f.name} className="ic-family">
               {i > 0 && <span className="ic-amp" aria-hidden="true">&amp;</span>}
@@ -187,18 +181,11 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
         <section id="story" className="story rise" aria-labelledby="h-story">
           <p className="kicker">Picture perfect</p>
           <h2 id="h-story" className="section-title gold-text">Our Story</h2>
-          <ol className="story-list">
-            {gallery.map((g, i) => (
-              <li key={g.src} className="story-item">
-                <figure className="story-frame">
-                  <span className="story-num" aria-hidden="true">{["I", "II", "III", "IV", "V"][i]}</span>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={g.src} alt={g.alt} loading="lazy" />
-                  <figcaption>{g.caption}</figcaption>
-                </figure>
-              </li>
-            ))}
-          </ol>
+          <figure className="story-frame">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/pre/wedding-2.webp" alt={`${coupleNames} laughing together on a garden swing`} loading="lazy" />
+            <figcaption>Two hearts, one story</figcaption>
+          </figure>
         </section>
 
         {/* ============ PROGRAMME ============ */}
@@ -278,7 +265,6 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
 
         {/* ============ THANK YOU ============ */}
         <section id="footer" className="farewell rise" aria-labelledby="h-thanks">
-          <ArchPhoto src="/pre/couple-5.jpg" alt={`${coupleNames} dancing beneath an arch at sunrise`} className="farewell-arch" />
           <h2 id="h-thanks" className="farewell-script">Thank you</h2>
           <p className="farewell-text">Your presence and blessings would make our special day complete. We can&apos;t wait to celebrate with you!</p>
           <Divider />
@@ -297,7 +283,7 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
         <footer className="credit">
           <p>Made with love for {coupleNames}</p>
           <p className="credit-promo">
-            Want a beautiful wedding website like this? Create yours with{" "}
+            Want a beautiful homecoming website like this? Create yours with{" "}
             <a href="https://wa.me/94707819074" target="_blank" rel="noreferrer">invitemint</a>
           </p>
         </footer>

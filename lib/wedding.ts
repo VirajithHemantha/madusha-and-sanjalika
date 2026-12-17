@@ -9,7 +9,7 @@ export const wedding = {
   // Leave empty to use whatever domain the admin page is opened on.
   baseUrl: "",
 
-  eventName: "Wedding",
+  eventName: "Homecoming",
   dateShort: "30 . 01 . 27",
   dateLong: "30 January 2027",
   weekday: "Saturday",
@@ -24,7 +24,7 @@ export const wedding = {
   // Groom and bride with their parents, shown on the invitation card in this order
   families: [
     { name: "Madusha", role: "The Groom", relation: "Son of", parents: ["Mr. & Mrs. Hathurusinghe"] },
-    { name: "Sanjalika", role: "The Bride", relation: "Daughter of", parents: ["Mr. & Mrs. Jayakodi"] },
+    { name: "Sanjalika", role: "The Bride", relation: "Daughter of", parents: ["Mr. & Mrs. Jayakody"] },
   ] as { name: string; role: string; relation: string; parents: string[] }[],
 
   venue: {
@@ -37,7 +37,7 @@ export const wedding = {
   // Programme, shown as a timeline. Leave time empty until it is confirmed.
   events: [
     { title: "Poruwa Ceremony", time: "10:30 AM", icon: "rings", note: "The traditional Poruwa ceremony" },
-    { title: "Wedding Lunch", time: "", icon: "utensils", note: "A celebration feast with family and friends" },
+    { title: "Homecoming Lunch", time: "", icon: "utensils", note: "A celebration feast with family and friends" },
     { title: "Celebration", time: "", icon: "music", note: "Music, dance and joyful moments" },
     { title: "Farewell", time: "4:30 PM", icon: "pin", note: "Fond farewells to the newlyweds" },
   ],
