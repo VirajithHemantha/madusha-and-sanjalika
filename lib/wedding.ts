@@ -35,7 +35,6 @@ export const wedding = {
 
   // Programme, shown as a timeline. Leave time empty until it is confirmed.
   events: [
-    { title: "Poruwa Ceremony", time: "", icon: "rings", note: "The traditional Poruwa ceremony" },
     { title: "Homecoming Lunch", time: "", icon: "utensils", note: "A celebration feast with family and friends" },
     { title: "Celebration", time: "", icon: "music", note: "Music, dance and joyful moments" },
     { title: "Farewell", time: "4:30 PM", icon: "pin", note: "Fond farewells to the newlyweds" },
